@@ -1,10 +1,23 @@
-# How a reel like this is made: a free guide
+# How a reel is made
 
-A short, honest guide to the way the *Shapes of Mind* reels are made: an AI assistant writes a web page, the page draws every frame from a clock, a renderer turns it into an MP4, checks test the result, and a person approves it.
+## Problem
 
-- It is **not** "no-code". You read and direct the code, run the checks and decide.
-- It makes **no promise** about views, followers, income, time or cost.
-- Everything here was written for creators who want to make short videos for their own brand. Copy what is useful.
+Many guides to AI video promise views or a one-click tool. This one shows the work: what the AI does, what a person decides, and what gets checked before anything is posted.
+
+## What it does
+
+It describes how the *Shapes of Mind* reels are made. An AI assistant writes a web page, the page draws every frame from a clock, a renderer turns it into an MP4, checks test the file, and a person approves it. There are seven steps, an example prompt and a list of checks to copy.
+
+## How it was checked
+
+The licence notes were researched on 14 November 2026 and not confirmed against every original page. Each one says what is still open.
+
+## Limits
+
+- You read and direct code; it is not a "no-code" method.
+- It promises nothing about views, income, time or cost.
+- The checks prove that a file is technically right. They don't prove that the video is good.
+- The author's own check scripts are not included.
 
 **Tools named in this guide** (plain-text mentions only; no affiliation or endorsement is implied): Claude Code (Anthropic), HyperFrames (HeyGen), GSAP, FFmpeg, ElevenLabs. Paid parts in the author's setup: a Claude plan for the assistant and an ElevenLabs plan for the AI voice and sound effects. Free parts: HyperFrames (Apache-2.0 per its repository), GSAP, FFmpeg. Check each licence on its own page before you rely on it; see "Check before you publish" at the end.
 
